@@ -17,7 +17,7 @@ h1 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; }
 .fila {
   display: flex;
   gap: 12px;                   /* separación entre cajas */
-  justify-content: space-between;  /* reparte en horizontal */
+  justify-content: center;  /* reparte en horizontal */
   align-items: center;        /* centra en vertical */
 }
 
