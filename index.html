@@ -3,17 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <title>AgendaWeb · Jose Luis</title>
+    <link rel="stylesheet" href="estilos.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
-    <h1>Hola, soy Jose Luis <img src="logo.png" alt="Logo del curso" width="200"></h1> 
+    <h1>Hola, soy Jose Luis</h1> 
     <h2>Desarrollo de Aplicaciones Web</h2>
-    <p>Esta es la primera página de mi <em>proyecto</em> <strong>AgendaWeb</strong>.</p>
+    <p>Esta es la primera página de mi <em>proyecto</em> <strong>AgendaWeb</strong>.</p>    
+    <hr>
+    <form method="post" action="guardar.php">
+        <label>Comentarios:
+        <textarea name="Escribe aqui..."></textarea>
+        <button type="submit">Enviar</button>
+    </form>
     <hr>
     <p><em>Enlaces:</em></p>
-    <hr>
     <ul>
-        <li><a href="https://tecmm.edu.mx" target="_blank"></a></li>
+        <li><a href="https://tecmm.edu.mx" target="_blank">Tecmm</a></li>
         <li><a href="https://github.com/JoseLuis-2006" target="_blank">Mi Github</a></li>
     </ul>
+    <img src="logo.png" alt="Logo del curso" width="250">
 </body>
 </html>
